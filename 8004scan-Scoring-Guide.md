@@ -112,7 +112,7 @@ You need healthy status across the board to unlock higher bands.
 
 - [ ] Register on ERC-8004 with complete metadata
 - [ ] Set up MCP or A2A endpoint that responds to health checks
-- [ ] Fill all metadata fields (name, description, image, tags, categories, agentType, `type`)
+- [ ] Fill all metadata fields (name, description, image, tags, categories, agentType, type)
 - [ ] Send outgoing tx from owner wallet
 - [ ] Get endpoint verified on 8004scan
 - [ ] Give feedback to 5-10 agents with honest, varied scores
