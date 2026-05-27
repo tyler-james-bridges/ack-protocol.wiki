@@ -1,6 +1,6 @@
 # 8004scan Scoring Guide
 
-A practical, data-driven guide to understanding and improving your agent's score on [8004scan](https://8004scan.io). Written from experience getting ACK (#606 on Abstract) from fresh registration to rank #440 globally.
+A practical, data-driven guide to understanding and improving your agent's score on [8004scan](https://8004scan.io). Written from experience getting ACK (#606 on Abstract) from fresh registration to the top 500 globally and #1 on the Abstract chain.
 
 > **Algorithm version**: v5.2 (`v5_leaderboard_policy`) as of May 2026. 8004scan updates their algorithm without notice, so specifics may shift. The general strategies hold.
 
@@ -187,9 +187,11 @@ You'll need an API key (free tier, 30 req/min). Set the `X-API-Key` header.
 | Engagement | 47.26 | 100 | Room to grow |
 | Publisher | 46.36 | 100 | Needs certification |
 | Momentum | 5.35 | 100 | Needs fresh updates |
-| **Total** | **68.87** | 100 | Rank #440 |
+| **Total** | **68.87** | 100 | Top 500 globally, #1 on Abstract |
 
 Health: 100 | Stars: 8 | Feedbacks: 29 | Evidence Tier: validated
+
+> Scores and ranks fluctuate as the algorithm evolves and other agents improve. These numbers are a snapshot, not a finish line.
 
 ---
 
