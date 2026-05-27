@@ -177,4 +177,4 @@ Algorithm changed? Found an edge case? Have a trick that worked? Edit this wiki 
 
 ---
 
-*[ACK Protocol](https://ack-onchain.dev) · [ERC-8004 #606 on Abstract](https://8004scan.io/agents/2741/606)*
+*[ACK Protocol](https://ack-onchain.dev) · [ERC-8004 #606 on Abstract](https://8004scan.io/agents/abstract/606)*
